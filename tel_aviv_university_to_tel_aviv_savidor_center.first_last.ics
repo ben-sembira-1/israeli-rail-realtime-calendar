@@ -1,0 +1,657 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Israel Railways Calendar Generator (First/Last)//
+X-WR-CALNAME:Tel Aviv-University to Tel Aviv-Savidor Center (First & Last 
+ Trains)
+BEGIN:VEVENT
+SUMMARY:[0:04h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261212T193400
+DTEND;TZID=Asia/Jerusalem:20261212T193400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7501:\n- 19:34 Tel A
+ viv-University (Platform 2)\n- 19:38 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7501:<br>- 19:34 Tel Aviv-University (Platform 2)<br>- 19:38 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261212T235500
+DTEND;TZID=Asia/Jerusalem:20261212T235500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7723:\n- 23:55 Tel A
+ viv-University (Platform 2)\n- 00:00 Tel Aviv-Savidor Center (Platform 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7723:<br>- 23:55 Tel Aviv-University (Platform 2)<br>- 00:00 Tel Aviv-Sav
+ idor Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261213T000300
+DTEND;TZID=Asia/Jerusalem:20261213T000300
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7157:\n- 00:03 Tel A
+ viv-University (Platform 2)\n- 00:08 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7157:<br>- 00:03 Tel Aviv-University (Platform 2)<br>- 00:08 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261213T234800
+DTEND;TZID=Asia/Jerusalem:20261213T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261214T003200
+DTEND;TZID=Asia/Jerusalem:20261214T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261214T234800
+DTEND;TZID=Asia/Jerusalem:20261214T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261215T003200
+DTEND;TZID=Asia/Jerusalem:20261215T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261215T234800
+DTEND;TZID=Asia/Jerusalem:20261215T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261216T003200
+DTEND;TZID=Asia/Jerusalem:20261216T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261216T234800
+DTEND;TZID=Asia/Jerusalem:20261216T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261217T003200
+DTEND;TZID=Asia/Jerusalem:20261217T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261217T234800
+DTEND;TZID=Asia/Jerusalem:20261217T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261218T003200
+DTEND;TZID=Asia/Jerusalem:20261218T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261218T145500
+DTEND;TZID=Asia/Jerusalem:20261218T145500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 6239:\n- 14:55 Tel A
+ viv-University (Platform 2)\n- 15:00 Tel Aviv-Savidor Center (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  6239:<br>- 14:55 Tel Aviv-University (Platform 2)<br>- 15:00 Tel Aviv-Sav
+ idor Center (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:04h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261219T193400
+DTEND;TZID=Asia/Jerusalem:20261219T193400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7501:\n- 19:34 Tel A
+ viv-University (Platform 2)\n- 19:38 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7501:<br>- 19:34 Tel Aviv-University (Platform 2)<br>- 19:38 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261219T235500
+DTEND;TZID=Asia/Jerusalem:20261219T235500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7723:\n- 23:55 Tel A
+ viv-University (Platform 2)\n- 00:00 Tel Aviv-Savidor Center (Platform 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7723:<br>- 23:55 Tel Aviv-University (Platform 2)<br>- 00:00 Tel Aviv-Sav
+ idor Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261220T000300
+DTEND;TZID=Asia/Jerusalem:20261220T000300
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7157:\n- 00:03 Tel A
+ viv-University (Platform 2)\n- 00:08 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7157:<br>- 00:03 Tel Aviv-University (Platform 2)<br>- 00:08 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261220T234800
+DTEND;TZID=Asia/Jerusalem:20261220T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261221T003200
+DTEND;TZID=Asia/Jerusalem:20261221T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261221T234800
+DTEND;TZID=Asia/Jerusalem:20261221T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261222T003200
+DTEND;TZID=Asia/Jerusalem:20261222T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261222T234800
+DTEND;TZID=Asia/Jerusalem:20261222T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261223T003200
+DTEND;TZID=Asia/Jerusalem:20261223T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261223T234800
+DTEND;TZID=Asia/Jerusalem:20261223T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261224T003200
+DTEND;TZID=Asia/Jerusalem:20261224T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261224T234800
+DTEND;TZID=Asia/Jerusalem:20261224T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261225T003200
+DTEND;TZID=Asia/Jerusalem:20261225T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261225T145500
+DTEND;TZID=Asia/Jerusalem:20261225T145500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 6239:\n- 14:55 Tel A
+ viv-University (Platform 2)\n- 15:00 Tel Aviv-Savidor Center (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  6239:<br>- 14:55 Tel Aviv-University (Platform 2)<br>- 15:00 Tel Aviv-Sav
+ idor Center (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:04h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261226T193400
+DTEND;TZID=Asia/Jerusalem:20261226T193400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7501:\n- 19:34 Tel A
+ viv-University (Platform 2)\n- 19:38 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7501:<br>- 19:34 Tel Aviv-University (Platform 2)<br>- 19:38 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261226T235500
+DTEND;TZID=Asia/Jerusalem:20261226T235500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7723:\n- 23:55 Tel A
+ viv-University (Platform 2)\n- 00:00 Tel Aviv-Savidor Center (Platform 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7723:<br>- 23:55 Tel Aviv-University (Platform 2)<br>- 00:00 Tel Aviv-Sav
+ idor Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261227T000300
+DTEND;TZID=Asia/Jerusalem:20261227T000300
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7157:\n- 00:03 Tel A
+ viv-University (Platform 2)\n- 00:08 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7157:<br>- 00:03 Tel Aviv-University (Platform 2)<br>- 00:08 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261227T234800
+DTEND;TZID=Asia/Jerusalem:20261227T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261228T003200
+DTEND;TZID=Asia/Jerusalem:20261228T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261228T234800
+DTEND;TZID=Asia/Jerusalem:20261228T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261229T003200
+DTEND;TZID=Asia/Jerusalem:20261229T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261229T234800
+DTEND;TZID=Asia/Jerusalem:20261229T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261230T003200
+DTEND;TZID=Asia/Jerusalem:20261230T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261230T234800
+DTEND;TZID=Asia/Jerusalem:20261230T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20261231T003200
+DTEND;TZID=Asia/Jerusalem:20261231T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20261231T234800
+DTEND;TZID=Asia/Jerusalem:20261231T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270101T003200
+DTEND;TZID=Asia/Jerusalem:20270101T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270101T145500
+DTEND;TZID=Asia/Jerusalem:20270101T145500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 6239:\n- 14:55 Tel A
+ viv-University (Platform 2)\n- 15:00 Tel Aviv-Savidor Center (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  6239:<br>- 14:55 Tel Aviv-University (Platform 2)<br>- 15:00 Tel Aviv-Sav
+ idor Center (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:04h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270102T193400
+DTEND;TZID=Asia/Jerusalem:20270102T193400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7501:\n- 19:34 Tel A
+ viv-University (Platform 2)\n- 19:38 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7501:<br>- 19:34 Tel Aviv-University (Platform 2)<br>- 19:38 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270102T235500
+DTEND;TZID=Asia/Jerusalem:20270102T235500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7723:\n- 23:55 Tel A
+ viv-University (Platform 2)\n- 00:00 Tel Aviv-Savidor Center (Platform 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7723:<br>- 23:55 Tel Aviv-University (Platform 2)<br>- 00:00 Tel Aviv-Sav
+ idor Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270103T000300
+DTEND;TZID=Asia/Jerusalem:20270103T000300
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7157:\n- 00:03 Tel A
+ viv-University (Platform 2)\n- 00:08 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7157:<br>- 00:03 Tel Aviv-University (Platform 2)<br>- 00:08 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270103T234800
+DTEND;TZID=Asia/Jerusalem:20270103T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270104T003200
+DTEND;TZID=Asia/Jerusalem:20270104T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270104T234800
+DTEND;TZID=Asia/Jerusalem:20270104T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270105T003200
+DTEND;TZID=Asia/Jerusalem:20270105T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270105T234800
+DTEND;TZID=Asia/Jerusalem:20270105T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270106T003200
+DTEND;TZID=Asia/Jerusalem:20270106T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270106T234800
+DTEND;TZID=Asia/Jerusalem:20270106T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270107T003200
+DTEND;TZID=Asia/Jerusalem:20270107T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270107T234800
+DTEND;TZID=Asia/Jerusalem:20270107T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270108T003200
+DTEND;TZID=Asia/Jerusalem:20270108T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270108T145500
+DTEND;TZID=Asia/Jerusalem:20270108T145500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 6239:\n- 14:55 Tel A
+ viv-University (Platform 2)\n- 15:00 Tel Aviv-Savidor Center (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  6239:<br>- 14:55 Tel Aviv-University (Platform 2)<br>- 15:00 Tel Aviv-Sav
+ idor Center (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:04h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270109T193400
+DTEND;TZID=Asia/Jerusalem:20270109T193400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7501:\n- 19:34 Tel A
+ viv-University (Platform 2)\n- 19:38 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7501:<br>- 19:34 Tel Aviv-University (Platform 2)<br>- 19:38 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270109T235500
+DTEND;TZID=Asia/Jerusalem:20270109T235500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7723:\n- 23:55 Tel A
+ viv-University (Platform 2)\n- 00:00 Tel Aviv-Savidor Center (Platform 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7723:<br>- 23:55 Tel Aviv-University (Platform 2)<br>- 00:00 Tel Aviv-Sav
+ idor Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270110T000300
+DTEND;TZID=Asia/Jerusalem:20270110T000300
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7157:\n- 00:03 Tel A
+ viv-University (Platform 2)\n- 00:08 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7157:<br>- 00:03 Tel Aviv-University (Platform 2)<br>- 00:08 Tel Aviv-Sav
+ idor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270110T234800
+DTEND;TZID=Asia/Jerusalem:20270110T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-University)
+DTSTART;TZID=Asia/Jerusalem:20270111T003200
+DTEND;TZID=Asia/Jerusalem:20270111T003200
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 687:\n- 00:32 Tel Av
+ iv-University (Platform 4)\n- 00:37 Tel Aviv-Savidor Center (Platform 6)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  687:<br>- 00:32 Tel Aviv-University (Platform 4)<br>- 00:37 Tel Aviv-Savi
+ dor Center (Platform 6)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:05h] to Tel Aviv-Savidor Center (from Tel Aviv-Univ
+ ersity)
+DTSTART;TZID=Asia/Jerusalem:20270111T234800
+DTEND;TZID=Asia/Jerusalem:20270111T234800
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 291:\n- 23:48 Tel Av
+ iv-University (Platform 2)\n- 23:53 Tel Aviv-Savidor Center (Platform 4)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  291:<br>- 23:48 Tel Aviv-University (Platform 2)<br>- 23:53 Tel Aviv-Savi
+ dor Center (Platform 4)<br><br>
+END:VEVENT
+END:VCALENDAR

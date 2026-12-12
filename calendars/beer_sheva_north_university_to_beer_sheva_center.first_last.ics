@@ -1,0 +1,719 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Israel Railways Calendar Generator (First/Last)//
+X-WR-CALNAME:Be'er Sheva-North/University to Be'er Sheva-Center (First & L
+ ast Trains)
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261212T205000
+DTEND;TZID=Asia/Jerusalem:20261212T205000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7015:\n- 20:50 Be'er
+  Sheva-North/University (Platform 3)\n- 20:59 Be'er Sheva-Center (Platform
+  5)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7015:<br>- 20:50 Be'er Sheva-North/University (Platform 3)<br>- 20:59 Be'
+ er Sheva-Center (Platform 5)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261213T000000
+DTEND;TZID=Asia/Jerusalem:20261213T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261213T000000
+DTEND;TZID=Asia/Jerusalem:20261213T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261213T234400
+DTEND;TZID=Asia/Jerusalem:20261213T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261214T001900
+DTEND;TZID=Asia/Jerusalem:20261214T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261214T234400
+DTEND;TZID=Asia/Jerusalem:20261214T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261215T001900
+DTEND;TZID=Asia/Jerusalem:20261215T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261215T234400
+DTEND;TZID=Asia/Jerusalem:20261215T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261216T001900
+DTEND;TZID=Asia/Jerusalem:20261216T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261216T234400
+DTEND;TZID=Asia/Jerusalem:20261216T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261217T001900
+DTEND;TZID=Asia/Jerusalem:20261217T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261217T234400
+DTEND;TZID=Asia/Jerusalem:20261217T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261218T001900
+DTEND;TZID=Asia/Jerusalem:20261218T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261218T140300
+DTEND;TZID=Asia/Jerusalem:20261218T140300
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 6625:\n- 14:03 Be'er
+  Sheva-North/University (Platform 3)\n- 14:12 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  6625:<br>- 14:03 Be'er Sheva-North/University (Platform 3)<br>- 14:12 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261219T205000
+DTEND;TZID=Asia/Jerusalem:20261219T205000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7015:\n- 20:50 Be'er
+  Sheva-North/University (Platform 3)\n- 20:59 Be'er Sheva-Center (Platform
+  5)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7015:<br>- 20:50 Be'er Sheva-North/University (Platform 3)<br>- 20:59 Be'
+ er Sheva-Center (Platform 5)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261220T000000
+DTEND;TZID=Asia/Jerusalem:20261220T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261220T000000
+DTEND;TZID=Asia/Jerusalem:20261220T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261220T234400
+DTEND;TZID=Asia/Jerusalem:20261220T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261221T001900
+DTEND;TZID=Asia/Jerusalem:20261221T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261221T234400
+DTEND;TZID=Asia/Jerusalem:20261221T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261222T001900
+DTEND;TZID=Asia/Jerusalem:20261222T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261222T234400
+DTEND;TZID=Asia/Jerusalem:20261222T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261223T001900
+DTEND;TZID=Asia/Jerusalem:20261223T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261223T234400
+DTEND;TZID=Asia/Jerusalem:20261223T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261224T001900
+DTEND;TZID=Asia/Jerusalem:20261224T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261224T234400
+DTEND;TZID=Asia/Jerusalem:20261224T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261225T001900
+DTEND;TZID=Asia/Jerusalem:20261225T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261225T144500
+DTEND;TZID=Asia/Jerusalem:20261225T144500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 6035:\n- 14:45 Be'er
+  Sheva-North/University (Platform 3)\n- 14:54 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  6035:<br>- 14:45 Be'er Sheva-North/University (Platform 3)<br>- 14:54 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261226T205000
+DTEND;TZID=Asia/Jerusalem:20261226T205000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7015:\n- 20:50 Be'er
+  Sheva-North/University (Platform 3)\n- 20:59 Be'er Sheva-Center (Platform
+  5)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7015:<br>- 20:50 Be'er Sheva-North/University (Platform 3)<br>- 20:59 Be'
+ er Sheva-Center (Platform 5)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261227T000000
+DTEND;TZID=Asia/Jerusalem:20261227T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261227T000000
+DTEND;TZID=Asia/Jerusalem:20261227T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261227T234400
+DTEND;TZID=Asia/Jerusalem:20261227T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261228T001900
+DTEND;TZID=Asia/Jerusalem:20261228T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261228T234400
+DTEND;TZID=Asia/Jerusalem:20261228T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261229T001900
+DTEND;TZID=Asia/Jerusalem:20261229T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261229T234400
+DTEND;TZID=Asia/Jerusalem:20261229T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261230T001900
+DTEND;TZID=Asia/Jerusalem:20261230T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261230T234400
+DTEND;TZID=Asia/Jerusalem:20261230T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20261231T001900
+DTEND;TZID=Asia/Jerusalem:20261231T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20261231T234400
+DTEND;TZID=Asia/Jerusalem:20261231T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270101T001900
+DTEND;TZID=Asia/Jerusalem:20270101T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270101T144500
+DTEND;TZID=Asia/Jerusalem:20270101T144500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 6035:\n- 14:45 Be'er
+  Sheva-North/University (Platform 3)\n- 14:54 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  6035:<br>- 14:45 Be'er Sheva-North/University (Platform 3)<br>- 14:54 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270102T205000
+DTEND;TZID=Asia/Jerusalem:20270102T205000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7015:\n- 20:50 Be'er
+  Sheva-North/University (Platform 3)\n- 20:59 Be'er Sheva-Center (Platform
+  5)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7015:<br>- 20:50 Be'er Sheva-North/University (Platform 3)<br>- 20:59 Be'
+ er Sheva-Center (Platform 5)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270103T000000
+DTEND;TZID=Asia/Jerusalem:20270103T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270103T000000
+DTEND;TZID=Asia/Jerusalem:20270103T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270103T234400
+DTEND;TZID=Asia/Jerusalem:20270103T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270104T001900
+DTEND;TZID=Asia/Jerusalem:20270104T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270104T234400
+DTEND;TZID=Asia/Jerusalem:20270104T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270105T001900
+DTEND;TZID=Asia/Jerusalem:20270105T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270105T234400
+DTEND;TZID=Asia/Jerusalem:20270105T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270106T001900
+DTEND;TZID=Asia/Jerusalem:20270106T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270106T234400
+DTEND;TZID=Asia/Jerusalem:20270106T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270107T001900
+DTEND;TZID=Asia/Jerusalem:20270107T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270107T234400
+DTEND;TZID=Asia/Jerusalem:20270107T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270108T001900
+DTEND;TZID=Asia/Jerusalem:20270108T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270108T144500
+DTEND;TZID=Asia/Jerusalem:20270108T144500
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 6035:\n- 14:45 Be'er
+  Sheva-North/University (Platform 3)\n- 14:54 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  6035:<br>- 14:45 Be'er Sheva-North/University (Platform 3)<br>- 14:54 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270109T205000
+DTEND;TZID=Asia/Jerusalem:20270109T205000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7015:\n- 20:50 Be'er
+  Sheva-North/University (Platform 3)\n- 20:59 Be'er Sheva-Center (Platform
+  5)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7015:<br>- 20:50 Be'er Sheva-North/University (Platform 3)<br>- 20:59 Be'
+ er Sheva-Center (Platform 5)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270110T000000
+DTEND;TZID=Asia/Jerusalem:20270110T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270110T000000
+DTEND;TZID=Asia/Jerusalem:20270110T000000
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 7615:\n- 00:00 Be'er
+  Sheva-North/University (Platform 3)\n- 00:09 Be'er Sheva-Center (Platform
+  3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  7615:<br>- 00:00 Be'er Sheva-North/University (Platform 3)<br>- 00:09 Be'
+ er Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270110T234400
+DTEND;TZID=Asia/Jerusalem:20270110T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/University)
+DTSTART;TZID=Asia/Jerusalem:20270111T001900
+DTEND;TZID=Asia/Jerusalem:20270111T001900
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 679:\n- 00:19 Be'er 
+ Sheva-North/University (Platform 3)\n- 00:28 Be'er Sheva-Center (Platform 
+ 3)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  679:<br>- 00:19 Be'er Sheva-North/University (Platform 3)<br>- 00:28 Be'e
+ r Sheva-Center (Platform 3)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [0:09h] to Be'er Sheva-Center (from Be'er Sheva-North/
+ University)
+DTSTART;TZID=Asia/Jerusalem:20270111T234400
+DTEND;TZID=Asia/Jerusalem:20270111T234400
+DESCRIPTION:Last update: 2026-12-12 06:40:37\n\nTrain 51:\n- 23:44 Be'er S
+ heva-North/University (Platform 3)\n- 23:53 Be'er Sheva-Center (Platform 4
+ )
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-12 06:40:37<br><br>Train
+  51:<br>- 23:44 Be'er Sheva-North/University (Platform 3)<br>- 23:53 Be'er
+  Sheva-Center (Platform 4)<br><br>
+END:VEVENT
+END:VCALENDAR
