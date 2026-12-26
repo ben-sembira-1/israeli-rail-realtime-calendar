@@ -1,0 +1,982 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Israel Railways Calendar Generator (First/Last)//
+X-WR-CALNAME:Tel Aviv-Savidor Center to Haifa-Bat Galim (First & Last Trai
+ ns)
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20261226T201200
+DTEND;TZID=Asia/Jerusalem:20261226T201200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7150:\n- 20:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 20:15 Tel Aviv-University (Platform 1)\
+ n- 20:40 Binyamina (Platform 2)\n- 20:53 Atlit (Platform 2)\n- 21:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 21:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7150:<br>- 20:12 Tel Aviv-Savidor Center (Platform 1)<br>- 20:15 Tel Aviv
+ -University (Platform 1)<br>- 20:40 Binyamina (Platform 2)<br>- 20:53 Atli
+ t (Platform 2)<br>- 21:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 2
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:20h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20261226T234800
+DTEND;TZID=Asia/Jerusalem:20261226T234800
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7224:\n- 23:48 Tel A
+ viv-Savidor Center (Platform 1)\n- 23:51 Tel Aviv-University (Platform 1)\
+ n\nTrain 7158:\n- 00:15 Tel Aviv-University (Platform 1)\n- 00:40 Binyamin
+ a (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa-Hof HaKarmel (Ra
+ zi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7224:<br>- 23:48 Tel Aviv-Savidor Center (Platform 1)<br>- 23:51 Tel Aviv
+ -University (Platform 1)<br><br>Train 7158:<br>- 00:15 Tel Aviv-University
+  (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atlit (Platform
+  2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 01:08 Haifa-
+ Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20261227T001200
+DTEND;TZID=Asia/Jerusalem:20261227T001200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7158:\n- 00:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 00:15 Tel Aviv-University (Platform 1)\
+ n- 00:40 Binyamina (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7158:<br>- 00:12 Tel Aviv-Savidor Center (Platform 1)<br>- 00:15 Tel Aviv
+ -University (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atli
+ t (Platform 2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 0
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20261227T232900
+DTEND;TZID=Asia/Jerusalem:20261227T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20261228T042100
+DTEND;TZID=Asia/Jerusalem:20261228T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20261228T232900
+DTEND;TZID=Asia/Jerusalem:20261228T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20261229T042100
+DTEND;TZID=Asia/Jerusalem:20261229T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20261229T232900
+DTEND;TZID=Asia/Jerusalem:20261229T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20261230T042100
+DTEND;TZID=Asia/Jerusalem:20261230T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20261230T232900
+DTEND;TZID=Asia/Jerusalem:20261230T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20261231T042100
+DTEND;TZID=Asia/Jerusalem:20261231T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20261231T232900
+DTEND;TZID=Asia/Jerusalem:20261231T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:13h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270101T052600
+DTEND;TZID=Asia/Jerusalem:20270101T052600
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 6108:\n- 05:26 Tel A
+ viv-Savidor Center (Platform 1)\n- 05:29 Tel Aviv-University (Platform 1)\
+ n- 05:37 Hertsliya (Platform 6)\n- 06:04 Binyamina (Platform 2)\n- 06:20 A
+ tlit (Platform 2)\n- 06:30 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n- 06
+ :39 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  6108:<br>- 05:26 Tel Aviv-Savidor Center (Platform 1)<br>- 05:29 Tel Aviv
+ -University (Platform 1)<br>- 05:37 Hertsliya (Platform 6)<br>- 06:04 Biny
+ amina (Platform 2)<br>- 06:20 Atlit (Platform 2)<br>- 06:30 Haifa-Hof HaKa
+ rmel (Razi`el) (Platform 1)<br>- 06:39 Haifa-Bat Galim (Platform 1)<br><br
+ >
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:10h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270101T132900
+DTEND;TZID=Asia/Jerusalem:20270101T132900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 6034:\n- 13:29 Tel A
+ viv-Savidor Center (Platform 1)\n- 13:32 Tel Aviv-University (Platform 1)\
+ n- 13:40 Hertsliya (Platform 6)\n- 14:04 Binyamina (Platform 2)\n- 14:20 A
+ tlit (Platform 2)\n- 14:30 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n- 14
+ :39 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  6034:<br>- 13:29 Tel Aviv-Savidor Center (Platform 1)<br>- 13:32 Tel Aviv
+ -University (Platform 1)<br>- 13:40 Hertsliya (Platform 6)<br>- 14:04 Biny
+ amina (Platform 2)<br>- 14:20 Atlit (Platform 2)<br>- 14:30 Haifa-Hof HaKa
+ rmel (Razi`el) (Platform 1)<br>- 14:39 Haifa-Bat Galim (Platform 1)<br><br
+ >
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270102T201200
+DTEND;TZID=Asia/Jerusalem:20270102T201200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7150:\n- 20:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 20:15 Tel Aviv-University (Platform 1)\
+ n- 20:40 Binyamina (Platform 2)\n- 20:53 Atlit (Platform 2)\n- 21:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 21:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7150:<br>- 20:12 Tel Aviv-Savidor Center (Platform 1)<br>- 20:15 Tel Aviv
+ -University (Platform 1)<br>- 20:40 Binyamina (Platform 2)<br>- 20:53 Atli
+ t (Platform 2)<br>- 21:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 2
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:20h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270102T234800
+DTEND;TZID=Asia/Jerusalem:20270102T234800
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7224:\n- 23:48 Tel A
+ viv-Savidor Center (Platform 1)\n- 23:51 Tel Aviv-University (Platform 1)\
+ n\nTrain 7158:\n- 00:15 Tel Aviv-University (Platform 1)\n- 00:40 Binyamin
+ a (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa-Hof HaKarmel (Ra
+ zi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7224:<br>- 23:48 Tel Aviv-Savidor Center (Platform 1)<br>- 23:51 Tel Aviv
+ -University (Platform 1)<br><br>Train 7158:<br>- 00:15 Tel Aviv-University
+  (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atlit (Platform
+  2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 01:08 Haifa-
+ Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270103T001200
+DTEND;TZID=Asia/Jerusalem:20270103T001200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7158:\n- 00:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 00:15 Tel Aviv-University (Platform 1)\
+ n- 00:40 Binyamina (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7158:<br>- 00:12 Tel Aviv-Savidor Center (Platform 1)<br>- 00:15 Tel Aviv
+ -University (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atli
+ t (Platform 2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 0
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270103T232900
+DTEND;TZID=Asia/Jerusalem:20270103T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270104T042100
+DTEND;TZID=Asia/Jerusalem:20270104T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270104T232900
+DTEND;TZID=Asia/Jerusalem:20270104T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270105T042100
+DTEND;TZID=Asia/Jerusalem:20270105T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270105T232900
+DTEND;TZID=Asia/Jerusalem:20270105T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270106T042100
+DTEND;TZID=Asia/Jerusalem:20270106T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270106T232900
+DTEND;TZID=Asia/Jerusalem:20270106T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270107T042100
+DTEND;TZID=Asia/Jerusalem:20270107T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270107T232900
+DTEND;TZID=Asia/Jerusalem:20270107T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:13h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270108T052600
+DTEND;TZID=Asia/Jerusalem:20270108T052600
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 6108:\n- 05:26 Tel A
+ viv-Savidor Center (Platform 1)\n- 05:29 Tel Aviv-University (Platform 1)\
+ n- 05:37 Hertsliya (Platform 6)\n- 06:04 Binyamina (Platform 2)\n- 06:20 A
+ tlit (Platform 2)\n- 06:30 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n- 06
+ :39 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  6108:<br>- 05:26 Tel Aviv-Savidor Center (Platform 1)<br>- 05:29 Tel Aviv
+ -University (Platform 1)<br>- 05:37 Hertsliya (Platform 6)<br>- 06:04 Biny
+ amina (Platform 2)<br>- 06:20 Atlit (Platform 2)<br>- 06:30 Haifa-Hof HaKa
+ rmel (Razi`el) (Platform 1)<br>- 06:39 Haifa-Bat Galim (Platform 1)<br><br
+ >
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:10h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270108T132900
+DTEND;TZID=Asia/Jerusalem:20270108T132900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 6034:\n- 13:29 Tel A
+ viv-Savidor Center (Platform 1)\n- 13:32 Tel Aviv-University (Platform 1)\
+ n- 13:40 Hertsliya (Platform 6)\n- 14:04 Binyamina (Platform 2)\n- 14:20 A
+ tlit (Platform 2)\n- 14:30 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n- 14
+ :39 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  6034:<br>- 13:29 Tel Aviv-Savidor Center (Platform 1)<br>- 13:32 Tel Aviv
+ -University (Platform 1)<br>- 13:40 Hertsliya (Platform 6)<br>- 14:04 Biny
+ amina (Platform 2)<br>- 14:20 Atlit (Platform 2)<br>- 14:30 Haifa-Hof HaKa
+ rmel (Razi`el) (Platform 1)<br>- 14:39 Haifa-Bat Galim (Platform 1)<br><br
+ >
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270109T201200
+DTEND;TZID=Asia/Jerusalem:20270109T201200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7150:\n- 20:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 20:15 Tel Aviv-University (Platform 1)\
+ n- 20:40 Binyamina (Platform 2)\n- 20:53 Atlit (Platform 2)\n- 21:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 21:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7150:<br>- 20:12 Tel Aviv-Savidor Center (Platform 1)<br>- 20:15 Tel Aviv
+ -University (Platform 1)<br>- 20:40 Binyamina (Platform 2)<br>- 20:53 Atli
+ t (Platform 2)<br>- 21:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 2
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:20h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270109T234800
+DTEND;TZID=Asia/Jerusalem:20270109T234800
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7224:\n- 23:48 Tel A
+ viv-Savidor Center (Platform 1)\n- 23:51 Tel Aviv-University (Platform 1)\
+ n\nTrain 7158:\n- 00:15 Tel Aviv-University (Platform 1)\n- 00:40 Binyamin
+ a (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa-Hof HaKarmel (Ra
+ zi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7224:<br>- 23:48 Tel Aviv-Savidor Center (Platform 1)<br>- 23:51 Tel Aviv
+ -University (Platform 1)<br><br>Train 7158:<br>- 00:15 Tel Aviv-University
+  (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atlit (Platform
+  2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 01:08 Haifa-
+ Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270110T001200
+DTEND;TZID=Asia/Jerusalem:20270110T001200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7158:\n- 00:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 00:15 Tel Aviv-University (Platform 1)\
+ n- 00:40 Binyamina (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7158:<br>- 00:12 Tel Aviv-Savidor Center (Platform 1)<br>- 00:15 Tel Aviv
+ -University (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atli
+ t (Platform 2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 0
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270110T232900
+DTEND;TZID=Asia/Jerusalem:20270110T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270111T042100
+DTEND;TZID=Asia/Jerusalem:20270111T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270111T232900
+DTEND;TZID=Asia/Jerusalem:20270111T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270112T042100
+DTEND;TZID=Asia/Jerusalem:20270112T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270112T232900
+DTEND;TZID=Asia/Jerusalem:20270112T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270113T042100
+DTEND;TZID=Asia/Jerusalem:20270113T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270113T232900
+DTEND;TZID=Asia/Jerusalem:20270113T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270114T042100
+DTEND;TZID=Asia/Jerusalem:20270114T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270114T232900
+DTEND;TZID=Asia/Jerusalem:20270114T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:13h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270115T052600
+DTEND;TZID=Asia/Jerusalem:20270115T052600
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 6108:\n- 05:26 Tel A
+ viv-Savidor Center (Platform 1)\n- 05:29 Tel Aviv-University (Platform 1)\
+ n- 05:37 Hertsliya (Platform 6)\n- 06:04 Binyamina (Platform 2)\n- 06:20 A
+ tlit (Platform 2)\n- 06:30 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n- 06
+ :39 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  6108:<br>- 05:26 Tel Aviv-Savidor Center (Platform 1)<br>- 05:29 Tel Aviv
+ -University (Platform 1)<br>- 05:37 Hertsliya (Platform 6)<br>- 06:04 Biny
+ amina (Platform 2)<br>- 06:20 Atlit (Platform 2)<br>- 06:30 Haifa-Hof HaKa
+ rmel (Razi`el) (Platform 1)<br>- 06:39 Haifa-Bat Galim (Platform 1)<br><br
+ >
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:10h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270115T132900
+DTEND;TZID=Asia/Jerusalem:20270115T132900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 6034:\n- 13:29 Tel A
+ viv-Savidor Center (Platform 1)\n- 13:32 Tel Aviv-University (Platform 1)\
+ n- 13:40 Hertsliya (Platform 6)\n- 14:04 Binyamina (Platform 2)\n- 14:20 A
+ tlit (Platform 2)\n- 14:30 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n- 14
+ :39 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  6034:<br>- 13:29 Tel Aviv-Savidor Center (Platform 1)<br>- 13:32 Tel Aviv
+ -University (Platform 1)<br>- 13:40 Hertsliya (Platform 6)<br>- 14:04 Biny
+ amina (Platform 2)<br>- 14:20 Atlit (Platform 2)<br>- 14:30 Haifa-Hof HaKa
+ rmel (Razi`el) (Platform 1)<br>- 14:39 Haifa-Bat Galim (Platform 1)<br><br
+ >
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270116T201200
+DTEND;TZID=Asia/Jerusalem:20270116T201200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7150:\n- 20:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 20:15 Tel Aviv-University (Platform 1)\
+ n- 20:40 Binyamina (Platform 2)\n- 20:53 Atlit (Platform 2)\n- 21:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 21:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7150:<br>- 20:12 Tel Aviv-Savidor Center (Platform 1)<br>- 20:15 Tel Aviv
+ -University (Platform 1)<br>- 20:40 Binyamina (Platform 2)<br>- 20:53 Atli
+ t (Platform 2)<br>- 21:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 2
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:20h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270116T234800
+DTEND;TZID=Asia/Jerusalem:20270116T234800
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7224:\n- 23:48 Tel A
+ viv-Savidor Center (Platform 1)\n- 23:51 Tel Aviv-University (Platform 1)\
+ n\nTrain 7158:\n- 00:15 Tel Aviv-University (Platform 1)\n- 00:40 Binyamin
+ a (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa-Hof HaKarmel (Ra
+ zi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7224:<br>- 23:48 Tel Aviv-Savidor Center (Platform 1)<br>- 23:51 Tel Aviv
+ -University (Platform 1)<br><br>Train 7158:<br>- 00:15 Tel Aviv-University
+  (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atlit (Platform
+  2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 01:08 Haifa-
+ Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270117T001200
+DTEND;TZID=Asia/Jerusalem:20270117T001200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7158:\n- 00:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 00:15 Tel Aviv-University (Platform 1)\
+ n- 00:40 Binyamina (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7158:<br>- 00:12 Tel Aviv-Savidor Center (Platform 1)<br>- 00:15 Tel Aviv
+ -University (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atli
+ t (Platform 2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 0
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270117T232900
+DTEND;TZID=Asia/Jerusalem:20270117T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270118T042100
+DTEND;TZID=Asia/Jerusalem:20270118T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270118T232900
+DTEND;TZID=Asia/Jerusalem:20270118T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270119T042100
+DTEND;TZID=Asia/Jerusalem:20270119T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270119T232900
+DTEND;TZID=Asia/Jerusalem:20270119T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270120T042100
+DTEND;TZID=Asia/Jerusalem:20270120T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270120T232900
+DTEND;TZID=Asia/Jerusalem:20270120T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270121T042100
+DTEND;TZID=Asia/Jerusalem:20270121T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270121T232900
+DTEND;TZID=Asia/Jerusalem:20270121T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:13h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270122T052600
+DTEND;TZID=Asia/Jerusalem:20270122T052600
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 6108:\n- 05:26 Tel A
+ viv-Savidor Center (Platform 1)\n- 05:29 Tel Aviv-University (Platform 1)\
+ n- 05:37 Hertsliya (Platform 6)\n- 06:04 Binyamina (Platform 2)\n- 06:20 A
+ tlit (Platform 2)\n- 06:30 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n- 06
+ :39 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  6108:<br>- 05:26 Tel Aviv-Savidor Center (Platform 1)<br>- 05:29 Tel Aviv
+ -University (Platform 1)<br>- 05:37 Hertsliya (Platform 6)<br>- 06:04 Biny
+ amina (Platform 2)<br>- 06:20 Atlit (Platform 2)<br>- 06:30 Haifa-Hof HaKa
+ rmel (Razi`el) (Platform 1)<br>- 06:39 Haifa-Bat Galim (Platform 1)<br><br
+ >
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:10h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270122T132900
+DTEND;TZID=Asia/Jerusalem:20270122T132900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 6034:\n- 13:29 Tel A
+ viv-Savidor Center (Platform 1)\n- 13:32 Tel Aviv-University (Platform 1)\
+ n- 13:40 Hertsliya (Platform 6)\n- 14:04 Binyamina (Platform 2)\n- 14:20 A
+ tlit (Platform 2)\n- 14:30 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n- 14
+ :39 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  6034:<br>- 13:29 Tel Aviv-Savidor Center (Platform 1)<br>- 13:32 Tel Aviv
+ -University (Platform 1)<br>- 13:40 Hertsliya (Platform 6)<br>- 14:04 Biny
+ amina (Platform 2)<br>- 14:20 Atlit (Platform 2)<br>- 14:30 Haifa-Hof HaKa
+ rmel (Razi`el) (Platform 1)<br>- 14:39 Haifa-Bat Galim (Platform 1)<br><br
+ >
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270123T201200
+DTEND;TZID=Asia/Jerusalem:20270123T201200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7150:\n- 20:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 20:15 Tel Aviv-University (Platform 1)\
+ n- 20:40 Binyamina (Platform 2)\n- 20:53 Atlit (Platform 2)\n- 21:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 21:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7150:<br>- 20:12 Tel Aviv-Savidor Center (Platform 1)<br>- 20:15 Tel Aviv
+ -University (Platform 1)<br>- 20:40 Binyamina (Platform 2)<br>- 20:53 Atli
+ t (Platform 2)<br>- 21:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 2
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:20h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270123T234800
+DTEND;TZID=Asia/Jerusalem:20270123T234800
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7224:\n- 23:48 Tel A
+ viv-Savidor Center (Platform 1)\n- 23:51 Tel Aviv-University (Platform 1)\
+ n\nTrain 7158:\n- 00:15 Tel Aviv-University (Platform 1)\n- 00:40 Binyamin
+ a (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa-Hof HaKarmel (Ra
+ zi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7224:<br>- 23:48 Tel Aviv-Savidor Center (Platform 1)<br>- 23:51 Tel Aviv
+ -University (Platform 1)<br><br>Train 7158:<br>- 00:15 Tel Aviv-University
+  (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atlit (Platform
+  2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 01:08 Haifa-
+ Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[0:56h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270124T001200
+DTEND;TZID=Asia/Jerusalem:20270124T001200
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 7158:\n- 00:12 Tel A
+ viv-Savidor Center (Platform 1)\n- 00:15 Tel Aviv-University (Platform 1)\
+ n- 00:40 Binyamina (Platform 2)\n- 00:53 Atlit (Platform 2)\n- 01:01 Haifa
+ -Hof HaKarmel (Razi`el) (Platform 1)\n- 01:08 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  7158:<br>- 00:12 Tel Aviv-Savidor Center (Platform 1)<br>- 00:15 Tel Aviv
+ -University (Platform 1)<br>- 00:40 Binyamina (Platform 2)<br>- 00:53 Atli
+ t (Platform 2)<br>- 01:01 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 0
+ 1:08 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270124T232900
+DTEND;TZID=Asia/Jerusalem:20270124T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[1:44h] to Haifa-Bat Galim (from Tel Aviv-Savidor Center)
+DTSTART;TZID=Asia/Jerusalem:20270125T042100
+DTEND;TZID=Asia/Jerusalem:20270125T042100
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 106:\n- 04:21 Tel Av
+ iv-Savidor Center (Platform 1)\n- 04:29 Hertsliya (Platform 6)\n- 04:41 Ne
+ tanya (Platform 1)\n- 04:51 Hadera-West (Platform 2)\n- 05:00 Binyamina (P
+ latform 2)\n- 05:19 Haifa-Hof HaKarmel (Razi`el) (Platform 1)\n\nTrain 440
+ :\n- 05:59 Haifa-Hof HaKarmel (Razi`el) (Platform 4)\n- 06:05 Haifa-Bat Ga
+ lim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  106:<br>- 04:21 Tel Aviv-Savidor Center (Platform 1)<br>- 04:29 Hertsliya
+  (Platform 6)<br>- 04:41 Netanya (Platform 1)<br>- 04:51 Hadera-West (Plat
+ form 2)<br>- 05:00 Binyamina (Platform 2)<br>- 05:19 Haifa-Hof HaKarmel (R
+ azi`el) (Platform 1)<br><br>Train 440:<br>- 05:59 Haifa-Hof HaKarmel (Razi
+ `el) (Platform 4)<br>- 06:05 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚠️ Last [1:00h] to Haifa-Bat Galim (from Tel Aviv-Savidor Cent
+ er)
+DTSTART;TZID=Asia/Jerusalem:20270125T232900
+DTEND;TZID=Asia/Jerusalem:20270125T232900
+DESCRIPTION:Last update: 2026-12-27 01:12:33\n\nTrain 196:\n- 23:29 Tel Av
+ iv-Savidor Center (Platform 1)\n- 23:32 Tel Aviv-University (Platform 1)\n
+ - 23:59 Binyamina (Platform 2)\n- 00:13 Atlit (Platform 2)\n- 00:22 Haifa-
+ Hof HaKarmel (Razi`el) (Platform 1)\n- 00:29 Haifa-Bat Galim (Platform 1)
+X-ALT-DESC;FMTTYPE=text/html:Last update: 2026-12-27 01:12:33<br><br>Train
+  196:<br>- 23:29 Tel Aviv-Savidor Center (Platform 1)<br>- 23:32 Tel Aviv-
+ University (Platform 1)<br>- 23:59 Binyamina (Platform 2)<br>- 00:13 Atlit
+  (Platform 2)<br>- 00:22 Haifa-Hof HaKarmel (Razi`el) (Platform 1)<br>- 00
+ :29 Haifa-Bat Galim (Platform 1)<br><br>
+END:VEVENT
+END:VCALENDAR
